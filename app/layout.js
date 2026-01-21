@@ -2,9 +2,9 @@ import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
 
 export const metadata = {
-  title: "Price Tracker - Never Miss a Price Drop",
+  title: "Smart Price - Track Prices, Save Money",
   description:
-    "Track product prices across e-commerce sites and get alerts on price drops",
+    "Smart Price helps you track product prices across e-commerce sites and get instant alerts on price drops",
 };
 
 export default function RootLayout({ children }) {

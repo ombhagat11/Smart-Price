@@ -32,7 +32,7 @@ export default function ProductCard({ product }) {
   };
 
   return (
-    <Card className="hover:shadow-lg transition-shadow">
+    <Card className="hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300 border-gray-200/50 bg-white/80 backdrop-blur-sm">
       <CardHeader className="pb-3">
         <div className="flex gap-4">
           {product.image_url && (
@@ -40,20 +40,20 @@ export default function ProductCard({ product }) {
             <img
               src={product.image_url}
               alt={product.name}
-              className="w-20 h-20 object-cover rounded-md border"
+              className="w-24 h-24 object-cover rounded-xl border border-gray-200 shadow-sm"
             />
           )}
 
           <div className="flex-1 min-w-0">
-            <h3 className="font-semibold text-gray-900 line-clamp-2 mb-2">
+            <h3 className="font-semibold text-gray-900 line-clamp-2 mb-3 text-lg">
               {product.name}
             </h3>
 
             <div className="flex items-baseline gap-2">
-              <span className="text-3xl font-bold text-orange-500">
+              <span className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                 {product.currency} {product.current_price}
               </span>
-              <Badge variant="secondary" className="gap-1">
+              <Badge variant="secondary" className="gap-1 bg-blue-50 text-blue-700 border-blue-200">
                 <TrendingDown className="w-3 h-3" />
                 Tracking
               </Badge>
@@ -68,7 +68,7 @@ export default function ProductCard({ product }) {
             variant="outline"
             size="sm"
             onClick={() => setShowChart(!showChart)}
-            className="gap-1"
+            className="gap-1 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200"
           >
             {showChart ? (
               <>
@@ -83,7 +83,7 @@ export default function ProductCard({ product }) {
             )}
           </Button>
 
-          <Button variant="outline" size="sm" asChild className="gap-1">
+          <Button variant="outline" size="sm" asChild className="gap-1 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200">
             <Link href={product.url} target="_blank" rel="noopener noreferrer">
               <ExternalLink className="w-4 h-4" />
               View Product
